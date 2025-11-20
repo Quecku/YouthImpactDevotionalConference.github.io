@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youth Impact Devotional Conference</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #f7f7f7;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            top: 0;
+            z-index: 100;
+            color: #fff;
+        }
+
+        .navbar .logo {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .navbar ul li {
+            display: inline;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            width: 100%;
+            height: 450px;
+            background: url('https://images.pexels.com/photos/270280/pexels-photo-270280.jpeg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding-left: 60px;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            font-weight: 700;
+        }
+
+        /* SERMON SECTION */
+        .section-title {
+            padding: 40px 60px 10px;
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .sermons {
+            padding: 20px 60px 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card .content {
+            padding: 15px 20px;
+        }
+
+        .card .content h3 {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .card .content p {
+            margin-top: 5px;
+            color: #888;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #000;
+            color: #fff;
+            padding: 60px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .footer h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .footer p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .footer input {
+            width: 260px;
+            padding: 12px;
+            border-radius: 25px;
+            border: none;
+            margin-bottom: 15px;
+            outline: none;
+        }
+
+        .footer button {
+            width: 120px;
+            padding: 12px;
+            border: none;
+            border-radius: 25px;
+            background: #ffb742;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">Youth Impact</div>
+
+        <ul>
+            <li>Home</li>
+            <li>Program</li>
+            <li>Speakers</li>
+            <li>Sermons</li>
+            <li>Ministries</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Latest Sermons</h1>
+    </div>
+
+    <!-- SECTION TITLE -->
+    <div class="section-title">Conference Highlights</div>
+
+    <!-- SERMON CARDS -->
+    <div class="sermons">
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg" alt="">
+            <div class="content">
+                <p>February 19, 2023</p>
+                <h3>Spiritual Growth in Today's Youth</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/1309240/pexels-photo-1309240.jpeg" alt="">
+            <div class="content">
+                <p>February 16, 2023</p>
+                <h3>Finding Purpose Through Christ</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/747626/pexels-photo-747626.jpeg" alt="">
+            <div class="content">
+                <p>February 15, 2023</p>
+                <h3>The Power of Prayer & Reflection</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div>
+            <h3>Youth Impact Devotional Conference</h3>
+            <p>Building spiritually empowered, purpose-driven young believers.</p>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>+233 555 123 456</p>
+            <p>yidconference@example.com</p>
+        </div>
+
+        <div>
+            <h3>Location</h3>
+            <p>Accra, Ghana</p>
+            <p>Faith Impact Auditorium</p>
+        </div>
+
+        <div>
+            <h3>Stay Connected</h3>
+            <input type="email" placeholder="Enter your email">
+            <br>
+            <button>Sign Up</button>
+        </div>
+    </div>
+
+</body>
+</html>
